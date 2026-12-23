@@ -1,0 +1,249 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.4cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,url}
+\newtheorem{theorem}{Theorem}\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}{Lemma}\newtheorem{proposition}[lemma]{Proposition}
+\theoremstyle{remark}\newtheorem*{remark}{Remark}
+\newcommand{\s}{\sigma}\newcommand{\la}{\lambda}\newcommand{\al}{\alpha}\newcommand{\Ph}{\Phi}\newcommand{\Om}{\Omega}\newcommand{\rs}{r_*}
+\newcommand{\re}{\operatorname{Re}}\newcommand{\wt}{\widetilde}\newcommand{\tfr}[2]{{\textstyle\frac{#1}{#2}}}
+\emergencystretch=1.5em
+\title{Scalar-type mode stability of static vacuum black holes\\ with a cosmological constant in every dimension}
+\author{Arhan Canli\\[2pt]\small Quantavane\\\small\texttt{arhan@quantavane.com}}
+\date{Preprint, version 1.0, 24 December 2026. Not peer reviewed.}
+\begin{document}
+\maketitle
+\begin{abstract}\noindent
+Kodama and Ishibashi reduced the linear perturbations of static black holes in $D$ dimensions to master equations. For scalar-type gravitational perturbations with a cosmological constant $\Lambda$ their table of stability results stayed open for $D\ge5$ (anti-de~Sitter) and $D\ge7$ (de~Sitter); numerical work, mostly for $D=5$ to $11$, found no instability of neutral holes. We give explicit deformations of the potential that are positive for every mass and every $D\ge4$: for spherical, flat and hyperbolic horizons with $\Lambda<0$, and for spherical ones with $\Lambda\ge0$. They exclude exponentially growing and static scalar-type modes that are regular at the future horizons and, for $\Lambda=0$, bounded at infinity (static ones: decaying) or, for $\Lambda<0$, keep the conformal boundary metric fixed; we derive this boundary condition. For charged holes with $\Lambda=0$ one short argument covers all $D$ and all charges up to extremality; Vitchev proved $D=6$ to $11$ before, with computer assistance. For $\Lambda>0$ and non-round Einstein horizons, scalar modes with eigenvalue close to the lower limit do grow. \emph{Limits:} these are statements about single modes of the linearised equations. They give no decay rate, no bound for sums of infinitely many modes and nothing on non-linear stability. Not covered are rotating holes, charge together with $\Lambda$, and part of the eigenvalue range of non-round horizons for $\Lambda>0$.
+\end{abstract}
+
+\section{The question and the results}
+\subsection{What was known}\label{known}
+\emph{Proofs.} Ishibashi and Kodama \cite{KI1,IK,KI2} proved mode stability for tensor-type and vector-type perturbations of all static black holes with maximally symmetric horizon, neutral or charged, for every $D$ and $\Lambda$, and for scalar-type perturbations in these cases: neutral with $\Lambda=0$, all $D$; neutral with $\Lambda>0$, $D\le6$; $D=4$ with $\Lambda<0$, for the condition that the master variable vanishes at infinity; charged with $\Lambda\ge0$, $D=4,5$. The other entries of the scalar column in Table~I of their review \cite{IK11} are question marks, and the text says that the problem ``is left open''. Birmingham and Mokhtari \cite{BM} solved the massless hyperbolic hole exactly in every $D$. Hung, Keller and Wang \cite{HKW} proved boundedness in all $D$ and decay for $D\le6$ in the case $\Lambda=0$. For $D=4$, $\Lambda<0$ and a spherical horizon, with fixed metric at infinity, Graf and Holzegel proved linear stability \cite{GH2,GH1}. Vitchev \cite{Vi} (November 2026) proved the charged case with $\Lambda=0$ for $D=6$ to $11$ with computer assistance and found a closed zero-energy solution at extremality for every $D\ge4$. Newton \cite{Ne} (September 2026) put the static scalar-type equation of the spherical hole with $\Lambda<0$ into a form with two positive coefficients, for every $D\ge4$. He uses it for the static response to sources; dynamical frequencies are outside his scope and growing modes are not discussed. But it follows at once from his two signs that this family has no regular static mode, which is part (b) of Theorem~\ref{A} for it; see Section~\ref{sA}.
+
+\emph{Numerics and expansions.} Konoplya and Zhidenko found no growing mode for neutral de~Sitter holes \cite{KZ1} and for charged anti-de~Sitter holes \cite{KZ2} in $D=5$ to $11$; Morgan et al.\ \cite{Mo} found none for flat horizons and call the analytic question ``still an open problem''. Kimura \cite{Ki} constructs deformations by solving a differential equation numerically. One of his examples is the neutral de~Sitter hole with $D=10$, and he notes that a positive deformed potential was not known there. Kimura and Tanaka \cite{KT} prove that a regular deformation exists whenever the hole is stable, under some assumptions. Quasinormal frequencies are known analytically in the expansion in $1/D$ \cite{EST}.
+
+We have not found an earlier proof of Theorem~\ref{A} for $\Lambda<0$, $D\ge5$ (apart from the massless hyperbolic hole and the static part just mentioned) or for $\Lambda>0$, $D\ge7$, or of Theorem~\ref{Dt} for $D\ge12$. Section~\ref{search} lists where we looked and where we did not.
+
+\subsection{Setting}\label{set}
+Let $D=n+2$, $n\ge2$, and
+\begin{equation}\label{metric} ds^2=-f\,dt^2+\frac{dr^2}f+r^2\gamma_{ij}dz^idz^j,\qquad f=K-\la r^2-\frac{2M}{r^{n-1}},\qquad R_{\mu\nu}=(n+1)\la\,g_{\mu\nu},\end{equation}
+where $\gamma$ is a complete metric with Ricci tensor $(n-1)K\gamma$, $K\in\{1,0,-1\}$: the round sphere, flat space or hyperbolic space, a quotient of them, or another Einstein space. We work in the region outside a non-degenerate event horizon $r_h$ where $f>0$; for $\la>0$ it ends at the cosmological horizon $r_c$. As usual $d\rs=dr/f$. We write
+\[ x=\frac{2M}{r^{n-1}},\qquad y=\la r^2,\qquad m=k^2-nK,\qquad H=m+\tfr{n(n+1)}2x,\qquad h=r^{n/2-1}H .\]
+Let $S$ be a function on the horizon space with $\Delta_\gamma S=-k^2S$, $k^2\ne0$, $S_i=-k^{-1}\nabla_iS$ and $S_{ij}=k^{-2}\nabla_i\nabla_jS+\frac1n\gamma_{ij}S$. A \emph{scalar-type mode} is a perturbation
+\begin{equation}\label{pert} h_{ab}=f_{ab}S,\qquad h_{ai}=r f_aS_i,\qquad h_{ij}=2r^2(H_L\gamma_{ij}S+H_TS_{ij})\end{equation}
+that solves the linearised Einstein equations, with coefficients $e^{\s t}$ times functions of $r$; $a,b$ stand for $t,r$. With $X_a=\frac rk(f_a+\frac rkD_aH_T)$ the gauge-invariant variables are \cite{KI1}
+\begin{equation}\label{gi} F=H_L+\frac{H_T}n+\frac{D^ar\,X_a}r,\qquad F_{ab}=f_{ab}+D_aX_b+D_bX_a ,\end{equation}
+where $D_a$ belongs to the two-dimensional metric $-f\,dt^2+dr^2/f$. If $F=F_{ab}=0$, the perturbation is a change of coordinates. On the round sphere $k^2=l(l+n-1)$ with $l=0,1,2,\dots$; the values $l=0$ and $l=1$ (where $m=0$) carry no dynamical degree of freedom \cite{KI1}. For every $K$ the case $k^2=0$ is a change of $M$, up to coordinates, by Birkhoff's theorem. If $m\neq0$, then $S_{ij}\ne0$, because $S_{ij}=0$ implies $k^2=nK$.
+
+\emph{Conditions at the ends.} (H) \emph{Regular at the future horizon}: in some gauge the components of the perturbation in the coordinates $t+\rs$, $r$ are smooth at $r_h$. For $\la>0$ we ask the same at the future cosmological horizon with $t-\rs$. (I$_-$) For $\la<0$, \emph{the boundary metric is fixed}: in some gauge all components in the orthonormal frame $f^{1/2}dt$, $f^{-1/2}dr$, $r\,e^i$ tend to $0$ for $r\to\infty$. This says that the conformal metric at infinity is unchanged up to a diffeomorphism. (I$_0$) For $\la=0$, \emph{bounded at infinity}: $F$ grows at most like a power of $r$. This holds if in some gauge the components in the orthonormal frame and their $r$-derivatives of order one are bounded. For static modes we ask that $F$ \emph{decays}, $F\to0$, which holds if these components and $r$ times their $r$-derivatives tend to $0$.
+
+\subsection{Results}
+The master variable $\Ph(r)$ of \cite{KI1} obeys $A\Ph=-\s^2\Ph$ with $A=-d^2/d\rs^2+V_S$; the potential is \eqref{VS} below. Put $u=h\Ph$.
+
+\begin{theorem}\label{A} Let $K\in\{1,0,-1\}$ and one of the following hold:
+\[\la<0,\ k^2>\max(nK,0);\qquad \la=0,\ K=1,\ k^2>n;\qquad \la>0,\ K=1,\ k^2\ge2(n+1).\]
+All masses with a non-degenerate event horizon are allowed, for $K=-1$ also $M\le0$. Then for every $n\ge2$:
+\begin{enumerate}\setlength{\itemsep}{1pt}
+\item[(a)] There is no scalar-type mode with $\re\s>0$ that is regular at the future horizon(s), and has a fixed boundary metric if $\la<0$, or is bounded at infinity if $\la=0$.
+\item[(b)] Every static scalar-type mode ($\s=0$) that is regular at the future horizon(s), and has a fixed boundary metric if $\la<0$, or decays at infinity if $\la=0$, is a change of coordinates.
+\item[(c)] Let $A$ be the self-adjoint operator in $L^2(d\rs)$ given for $\la<0$ by the condition $(f/h^2)u'\to0$ at infinity; for $\la\ge0$ no condition is needed. Then $(\Ph,A\Ph)>0$ for every $\Ph\ne0$ in its domain.
+\end{enumerate}\end{theorem}
+Part (c) does not say that there is a gap: the spectrum begins at $0$. On the round sphere all modes with $l\ge2$ are covered, since $l=2$ gives $k^2=2(n+1)$. For $\la\le0$, $K=1$ and \emph{any} compact Einstein horizon all non-constant eigenfunctions with $m\ne0$ are covered: by the theorems of Lichnerowicz and Obata $k^2\ge n$, with equality only on the round sphere.
+
+\begin{theorem}[boundary condition]\label{B} Let $\la<0$, $k^2>\max(nK,0)$ and $\s\in\mathbb C$. A scalar-type mode given by a solution $u$ of the master equation has a fixed boundary metric if and only if $(f/h^2)u'\to0$ for $r\to\infty$. For $D\ge5$ this is the Friedrichs extension of $A$: for $D\ge7$ no condition is needed, for $D=6$ it means $\Ph\to0$, and for $D=5$ it excludes the logarithmic solution. For $D=4$ it is the Robin condition $d\Ph/d\rs\to(6M|\la|/m)\Ph$, not $\Ph\to0$.
+\end{theorem}
+The case $D=4$ is known \cite{MP}. For $D\ge5$ we claim no priority: the condition is the expected one, and for $M=0$ the possible conditions were classified in \cite{IW}. In $D=4,5,6$ other self-adjoint conditions exist. They move the boundary metric, and for $D=4$ some of them lead to growing modes \cite{AD}.
+
+\begin{corollary}\label{cor} The four question marks in the neutral scalar column of Table~I of \cite{IK11} ($K=1$: $\la<0$, $D\ge5$ and $\la>0$, $D\ge7$; $K=0$ and $K=-1$: $\la<0$, $D\ge5$) can be replaced by ``OK'', for $\la>0$ only if the horizon is the round sphere or a quotient of it. Together with the results of \cite{KI1,IK,KI2} for tensor-type and vector-type modes, a neutral static black hole \eqref{metric} with maximally symmetric horizon has no growing gravitational mode in any $D\ge4$, for the boundary conditions stated there.
+\end{corollary}
+By its caption the scalar column of the table is meant for all Einstein horizons, with one exception in $D=6$. For $\la<0$ the ``OK'' holds in this sense for compact horizons, because Theorem~\ref{A} covers all eigenvalues $k^2\ne0$ with $m\ne0$. For $\la>0$ and $D\ge7$ it does not, by Theorem~\ref{C}.
+
+For $D=4$ and $\la<0$ the ``OK'' in the table refers to the condition $\Ph\to0$. For the scalar type with \emph{fixed boundary metric} in $D=4$ one has to use Theorem~\ref{A}(c), or \cite{GH2} for the sphere, instead of the table; for the vector type in $D=4$ the vanishing of the master variable at infinity is the fixed boundary metric. Not in the list of modes, and not excluded, are changes of mass, rotation and horizon shape, which are exact solutions.
+
+\begin{theorem}[growing modes]\label{C} Let $K=1$, $\la>0$, $n\ge3$, let the horizon space be compact and let $M>0$ with $r_h<r_c$ be given. There is $m_0>0$, depending on $n$, $\la$ and $M$, such that every eigenvalue with $n<k^2<n+m_0$ gives a scalar-type mode with $\s>0$ that is regular at both future horizons.
+\end{theorem}
+On the round sphere there is no such eigenvalue. For $n=3$ the theorem is empty, because three-dimensional Einstein spaces with $K=1$ are quotients of the round sphere and have no eigenvalue strictly between $3$ and $8$. For $n=4$ we know no example. For $n\ge5$ examples are $S^p\times S^{q}$ with $p\ge3$, $q\ge2$ and a hole close to the Nariai limit, for instance $S^3\times S^2$ with $r_c/r_h=3/2$ (Section~\ref{sC}). So the lower bound on $k^2$ for $\la>0$ in Theorem~\ref{A} cannot be dropped. The range $n+m_0\le k^2<2(n+1)$ is open. Tensor-type modes on such horizons are a separate question: some non-round horizons are unstable already for $\la=0$ \cite{GiHa}, and for $\la>0$ see \cite{GHP}.
+
+\begin{theorem}[charge, $\la=0$]\label{Dt} Let $K=1$, $\la=0$, $f=1-2M/r^{n-1}+Q^2/r^{2(n-1)}$ with $0\le Q^2\le M^2$, $n\ge2$, and $k^2=l(l+n-1)$ with real $l>1$. Let $V_{S-}$ be the Kodama--Ishibashi potential of the gravitational scalar-type mode. The equation $-d^2\Ph/d\rs^2+V_{S-}\Ph=-\s^2\Ph$ has no solution with $\re\s>0$ that decays at the horizon and at infinity, and $-d^2/d\rs^2+V_{S-}\ge0$.
+\end{theorem}
+The cases $D=4,5$ are due to Kodama and Ishibashi \cite{KI2}, and $D=6$ to $11$ with integer $l\ge2$ to Vitchev \cite{Vi}. What is added is one closed deformation for all $D$ at once, with a proof of half a page. It covers all compact Einstein horizons. With \cite{KI2} for the other types and for the electromagnetic scalar mode (\cite[(8.20)]{IK11}, positive for all parameters) it replaces the ``?'' for $K=1$, $\la=0$, $Q\neq0$, $D\ge6$ in Table~I. For $l=1$ only the electromagnetic scalar mode is dynamical, and it is stable \cite{KI2}. The theorem is stated for the master variable; we did not work out the regularity of the metric in the charged case.
+
+\subsection{What the theorems say and what they do not say}\label{limits}
+For each single $k^2$ allowed in Theorem~\ref{A} the deformed energy in Section~\ref{sA} is positive and conserved. So the master field with smooth initial data of compact support stays bounded on compact sets for all time. We give no rate of decay, no bound that is uniform in $k^2$ and therefore nothing about sums of infinitely many modes, and no non-linear statement. Not covered: rotating holes; charge with $\Lambda\ne0$ (for $\Lambda>0$ and $D\ge7$ some charged holes are unstable by numerical work \cite{KZ3}); boundary conditions for $\Lambda<0$ that move the boundary metric; degenerate neutral horizons.
+
+\subsection{The search for earlier work}\label{search}
+On 23 December 2026 we looked through the INSPIRE lists of papers that cite \cite{KI1,IK,KI2,IK11} and \cite{KZ1,KZ2,Mo,BM,HKW,Kod} (about one thousand papers, filtered by words in title and abstract, and all titles since July 2026); INSPIRE full text for ``S-deformation'' since 2017 (118 hits, the newest 100 read by title) and, among the citing papers with ``stability'' in the title, for ``arbitrary dimension''; the papers citing \cite{KT}; titles with ``stability'' and ``(anti-)de~Sitter'' or ``higher dimensions''; the arXiv listings of October to December 2026 by title; DataCite (which contains Zenodo and arXiv) for black hole stability since September 2026 and for ``S-deformation'', ``Kodama--Ishibashi'' and ``Tangherlini'' since June 2025; HAL, OSF and GitHub with one query each. Most entries were judged by title or abstract. On 24 December we added, by title: theses in INSPIRE, DataCite and OpenAlex, MathOverflow and Physics Stack Exchange, the open index of hexagonmath.org, and the arXiv listings of December once more. Not searched: Google Scholar, ADS, Semantic Scholar. For $D=4$ with $K=0,-1$ and fixed boundary metric we made no separate search. The preprint \cite{Ne} turned up only in the DataCite search; other work of this kind may have been missed.
+
+\section{Master equation and metric}
+\subsection{The potential and the deformation by $h$}
+The potential is \cite[(3.6), (3.7)]{KI1}
+\begin{align}\label{VS} V_S&=\frac{f}{16r^2H^2}\Bigl[n^4(n+1)^2x^3+n(n+1)\{4(2n^2-3n+4)m+n(n-2)(n-4)(n+1)K\}x^2\nonumber\\
+&\quad-12n\{(n-4)m+n(n+1)(n-2)K\}mx+16m^3+4Kn(n+2)m^2\\
+&\quad-\{n^3(n+2)(n+1)^2x^2-12n^2(n+1)(n-2)mx+4(n-2)(n-4)m^2\}\,y\Bigr].\nonumber\end{align}
+For any smooth $S(r)$ and $\wt V=V_S+f\,dS/dr-S^2$ one has $\int|\Ph_*|^2+V_S|\Ph|^2=\int|\Ph_*+S\Ph|^2+\wt V|\Ph|^2$ up to boundary terms ($\Ph_*=d\Ph/d\rs$, integrals over $\rs$). This is the $S$-deformation of \cite{KI1,IK}. The choice $S_1=fh'/h$ gives \cite[(8.22)]{IK11}
+\begin{equation}\label{V1} V_S+fS_1'-S_1^2=V_1:=\frac{f k^2}{2r^2H}\,[2m-(n+1)(n-2)x].\end{equation}
+In terms of $u=h\Ph$ the master equation is therefore
+\begin{equation}\label{ueq}(pu')'=\Bigl(q+\frac{\s^2}{fh^2}\Bigr)u,\qquad p=\frac f{h^2},\qquad q=\frac{V_1}{fh^2} .\end{equation}
+
+\begin{lemma}\label{L1} Let $\al(r)$ be smooth, $z=m/H$, $S=f(h'/h+\al/r)$ and $W=p\al/r$. Then $V_S+fS'-S^2=fC/r^2$ with
+\begin{equation}\label{Cdef} C=\frac{k^2}n\,[2(n-1)z-(n-2)]+\al[(n+1)x-2K]+f\bigl\{\al[n+1-2(n-1)z]+r\al'-\al^2\bigr\},\end{equation}
+and for every $u$
+\begin{equation}\label{en} p|u'|^2+q|u|^2+(W|u|^2)'=p\,\Bigl|u'+\frac{\al u}r\Bigr|^2+\frac{C\,|u|^2}{r^2h^2}.\end{equation}
+\end{lemma}
+\begin{proof} \eqref{en} is equivalent to $C/(r^2h^2)=q+W'-p\al^2/r^2$. Insert $\frac{n(n+1)}2\frac xH=1-z$, $rh'/h=\frac n2-1-(n-1)(1-z)$ and $rf'=2f-2K+(n+1)x$. The formula for $C$ is \eqref{V1} plus the same computation.\end{proof}
+
+\subsection{From the master variable to the metric and back}
+Let $\Om=r\,u(r)e^{\s t}$. The perturbation belonging to $u$ is \cite{KI1}
+\begin{equation}\label{cov} r^{n-2}F=\frac{(2H-nrf')\Om+2nr\,D^cr\,D_c\Om}{4nr^2H},\quad r^{n-2}F_{ab}=\frac{D_aD_b\Om-\frac12g_{ab}\Box\Om}H-(n-2)r^{n-2}F\,g_{ab}.\end{equation}
+Without the factor $e^{\s t}$, and with $2H-nrf'+2nf=2k^2$, \eqref{ueq} gives
+\begin{align}
+2Hr^{n-2}F&=\frac{k^2u}{nr}+fu',\label{F}\\
+2Hr^{n-2}(F^t_t-2F)&=-\Bigl\{\Bigl[\frac{2\s^2r}f+\frac{k^2}r+\frac{rV_1}f\Bigr]u+fu'\Bigl[n+2-\frac{rf'}f+\frac{2rh'}h\Bigr]\Bigr\},\label{Ft}\\
+2Hr^{n-2}(F^r_r-2F)&=\Bigl[\frac{2\s^2r}f-\frac{k^2}r+\frac{rV_1}f\Bigr]u+fu'\Bigl[2-n-\frac{rf'}f+\frac{2rh'}h\Bigr],\label{Fr}\\
+Hr^{n-2}F_{rt}&=\s\Bigl[u\Bigl(1-\frac{rf'}{2f}\Bigr)+ru'\Bigr].\label{Frt}
+\end{align}
+That these fields solve the linearised Einstein equations is due to \cite{KI1}. We also checked it from the full metric in exact arithmetic (program 1).
+
+\begin{lemma}[inversion]\label{inv} $\displaystyle k^2u\,e^{\s t}=n^2r^{n-1}\Bigl[D^ar\,D^br\,F_{ab}-2r\,D^ar\,D_aF+\frac{2H}nF\Bigr].$ Hence $u=0$ if and only if $F=F_{ab}=0$, and $u\,e^{\s t}$ is smooth at the future horizons if and only if $F$ and $F_{ab}$ are.
+\end{lemma}
+\begin{proof} The bracket is $fF^r_r-2rfF'+\frac{2H}nF$. Multiply it by $2Hr^{n-2}$ and insert \eqref{F}, \eqref{Fr} and the derivative of \eqref{F}, where $(fu')'=2\frac{h'}hfu'+(V_1+\s^2)\frac uf$ by \eqref{ueq}. The terms with $\s^2$ cancel. In $fF^r_r-2rfF'$ the factor of $fu'$ becomes $2f-rf'-\frac{2k^2}n=-\frac{2H}n$ and is cancelled by $\frac{2H}nF$. The factor of $u$ is
+\[\frac{k^2f}{nr}\Bigl[n-2(n-1)(1-z)\Bigr]-rV_1+\frac{2Hk^2}{n^2r}=\frac{2Hk^2}{n^2r},\]
+because $rV_1=\frac{k^2f}{nr}[2(n-1)z-(n-2)]$. This is the formula. All terms on its right side are scalars on the two-dimensional space built from $F$, $F_{ab}$ and smooth functions; so $u\,e^{\s t}$ is smooth where they are. The converse follows from \eqref{cov}.\end{proof}
+
+\begin{lemma}\label{all} Let $m\ne0$. For $\s\ne0$ and for $\s=0$ the gauge-invariant variables of every scalar-type mode are given by a solution $u$ of \eqref{ueq} through \eqref{cov}. For $\s=0$ in particular $F_{rt}=0$.\end{lemma}
+\begin{proof} For $\s\neq0$ this is \cite[Section~3]{KI1}. Let $\s=0$ and choose the gauge $X_a=0$, $H_T=0$. The parts odd and even under $t\to-t$ solve the equations separately. The odd part is $2F_{rt}S\,dt\,dr$, that is, $dt$ is replaced by $dt+\omega$ with $\omega=-(F_{rt}/f)S\,dr$. To linear order the mixed Einstein equations are $\nabla^i(f^{3/2}(d\omega)_{ij})=0$ on the slices of constant $t$, and the component $j=r$ is $k^2f^{1/2}r^{-2}F_{rt}S=0$. So $F_{rt}=0$. For the even part the traceless $ij$ equation is $F^a_a=-2(n-2)F$, the $ri$ equation is $D_b(r^{n-2}F^b_r)=2D_r(r^{n-2}F)$, and the $rr$ equation contains no second derivative in $r$; its terms with derivatives are a multiple of $\frac1{2r}(F^t_t)'+(\frac{f'}{2f}+\frac{n-1}r)F'$. After $F^t_t$ is eliminated, these are two linear equations of order one for $F^r_r$ and $F$, and the determinant of the coefficients of the derivatives is a nonzero multiple of $f'/f$. So on an interval with $f'\ne0$ the solutions form a space of dimension at most two. The fields \eqref{cov} with $\s=0$ are solutions (the identities are polynomial in $\s$), and by Lemma~\ref{inv} they form a space of dimension two. So they are all solutions. For $\la\le0$ one has $f'>0$ outside the horizon. For $\la>0$ the function $f'$ has one zero. There the function $u$ defined by Lemma~\ref{inv} is continuously differentiable and solves \eqref{ueq} on both sides, hence everywhere.\end{proof}
+
+\section{The deformations}
+\begin{proposition}\label{P} In the whole region considered, $C>0$ for these functions $\al$:
+\begin{enumerate}\setlength{\itemsep}{1pt}
+\item[(i)] $K=1$, $\la\ge0$, $k^2=l(l+n-1)$ with real $l\ge2$: $\ \al=l/(1-\beta\la r^2)$, $\beta=(l+n-3)/(2l+n-3)$. For $\la=0$ this is $\al=l$, and real $l>1$ is allowed.
+\item[(ii)] $\la<0$, $M>0$, $k^2>\max(nK,0)$: $\ \al=x_ht/(K-\la r^2)$, where $x_h=2M/r_h^{n-1}=K-\la r_h^2>0$ and $t>0$ is the root of $t^2+(n-1)t=k^2/x_h$.
+\item[(iii)] $\la<0$, $K=-1$, $M\le0$, $k^2>0$: $\ \al=0$.
+\end{enumerate}\end{proposition}
+The idea: $W=-pu_0'/u_0$ is the best choice if $u_0$ is the static solution that is regular at the outer end. For $M=0$ it is $r^{-l}$ in flat space and close to this in (anti-)de~Sitter space. The formulas for $\al$ interpolate this, and they work for every mass.
+
+\section{Proof of (i): $\la\ge0$}\label{s4}
+Here $x>0$, $f=1-y-x>0$, so $0\le y<1$. Let $e=1/(1-\beta y)\ge1$, $s=e-1\ge0$, $B=l/(l+n-3)$ and $X=xe$. Then $\beta=1/(1+B)$, $m=(l-1)(l+n)$, $r\al'=2le(e-1)$ and $1-y=(1+B)/e-B$. Expanding \eqref{Cdef} gives the identity
+\begin{align*}\frac{eHC}l={}&me(l-2)Bs^2+\tfr{n(n+1)}2X^2[l+(l-2)s]\\&+X\Bigl\{me[2n+(l-2)e]+\tfr{n(n+1)}2(l-2)Bs^2-(n^2-1)(l-1)-n(n^2-1)Bs\Bigr\}.\end{align*}
+Let $l\ge2$. The term with $X^2$ is positive and the one without $X$ is $\ge0$. With $e=1+s$ the curly bracket is at least
+\[(l-1)\bigl[(l+n)(2n+l-2)-(n^2-1)\bigr]+s\Bigl\{m(2n+l-2)-\frac{n(n^2-1)l}{l+n-3}\Bigr\}.\]
+The part without $s$ is positive, since $(l+n)(2n+l-2)\ge2n(n+2)>n^2-1$. The other one is not negative: $m(2n+l-2)\ge2nm$, and $2(l-1)(l+n)(l+n-3)\ge(n^2-1)l$ because $2(l-1)\ge l$ and $(l+n)(l+n-3)\ge(n+2)(n-1)\ge n^2-1$. So $C>0$. For $\la=0$ one has $s=0$, $e=1$, and only $l>0$ and $(l+n)(2n+l-2)>(n+1)(2n-1)>n^2-1$ are used; this holds for $l>1$.\hfill$\square$
+
+\section{Proof of (ii) and (iii): $\la<0$}\label{s5}
+We choose units with $\la=-1$. \emph{(iii)} At a non-degenerate horizon $r_hf'(r_h)=(n+1)r_h^2-(n-1)>0$, so $x_h=r_h^2-1>-2/(n+1)$. Since $M\le0$, $x_h\le x\le0$ and $H\ge m-n=k^2>0$. By \eqref{Cdef} with $\al=0$, $C=k^2[2m-(n+1)(n-2)x]/(2H)>0$.
+
+\emph{(ii)} Let $g=1/x_h$, $E=x_h/(K+r^2)$, $w=1-E$, $Y=(r_h/r)^{n-1}$, so that $x=Y/g$, $\al=tE$. As $K+r^2=f+x$ is positive and increasing, $0<E\le1$. Put
+\[\mu=gm=t^2+(n-1)t-nKg>0,\qquad\tau=t-2Kg .\]
+Since $r\al'=-2\al(1-KgE)$ and $gf=1/E-Y$, expanding \eqref{Cdef} gives the identity $g^2HC=t\,\mathcal D$ with
+\begin{equation}\label{D}\mathcal D=\mu tw+Y\Bigl\{\mu E(2n+\tau E)+\tfr{n(n+1)}2tw-(n^2-1)(t-1)\Bigr\}+\tfr{n(n+1)}2EY^2(2+\tau E).\end{equation}
+
+\emph{Step 0: $\tau>-1$.} This is clear for $K\le0$. For $K=1$, $g=1/(1+r_h^2)<1$. If $t\ge1$, then $\tau>-1$. If $t<1$, then $nt>t(t+n-1)>ng$, so $\tau>-g>-1$. Hence $2+\tau E>0$.
+
+\emph{Step 1: $t\le1$.} All terms of \eqref{D} are $\ge0$ and the last one is positive.
+
+\emph{Step 2: $t>1$, $K=1$ or $0$.} Then $\mu\ge(t-1)(t+n)$ and $2n+\tau E\ge2n-1$. Moreover $r^2/r_h^2=(1/E-Kg)/(1-Kg)\ge1/E$, so $1/Y\ge(1-w)^{-(n-1)/2}\ge1+\frac{n-1}2w$. Therefore
+\[\frac{\mathcal D}Y>(t-1)\Bigl\{(t+n)\bigl[tw(1+\tfr{n-1}2w)+(2n-1)(1-w)\bigr]+\frac t{t-1}\,\tfr{n(n+1)}2w-(n^2-1)\Bigr\}.\]
+With $t\ge1$ and $t/(t-1)>1$ the curly bracket is at least $(n+1)G(w)$, $G=n-(\frac{3n}2-2)w+\frac{n-1}2w^2$. $G$ is convex, $G'(1)=1-\frac n2\le0$ and $G(1)=\frac32$, so $G\ge\frac32$ on $[0,1]$.
+
+\emph{Step 3: $t>1$, $K=-1$.} Put $N=n-1$ and $v=1+g$. Now $\mu=t^2+Nt+ng$, $\tau>0$, $r^2/r_h^2=1+w/(Ev)$, $1/Y=(1+w/(Ev))^{N/2}$, and
+\[\frac{\mathcal D}Y>\mu\Bigl[\frac{tw}Y+2nE\Bigr]+\tfr{n(n+1)}2tw-N(N+2)(t-1).\]
+If $w\le\frac12$, then $2n\mu E\ge n(t^2+Nt)$ and $n(t^2+Nt)-N(N+2)(t-1)=nt^2-Nt+N(N+2)>0$.
+If $w\ge\frac12$ and $N\ge2$, then $1/Y\ge1+Nw/(2Ev)$, so by the inequality of the two means $\frac{tw}Y+2nE\ge2wN\sqrt{t/v}$. Also $\mu\ge N(t+g)=N(t-1+v)\ge2N\sqrt{(t-1)v}$. The product is at least $4wN^2(t-1)\ge2N^2(t-1)\ge N(N+2)(t-1)$.
+If $N=1$, use $1/Y\ge1$ and $\mu\ge t^2+t$: the bound $(t^2+t)(tw+4-4w)+3tw-3(t-1)$ is linear in $w$, equal to $4t^2+t+3$ at $w=0$ and to $t^3+t^2+3$ at $w=1$.\hfill$\square$
+
+\section{The boundary condition: proof of Theorem \ref{B}}\label{sB}
+Units $\la=-1$. In \eqref{ueq} $p\sim r^{4-n}/m^2$ and the right side is $O(r^{-n})u$. So $u=O(1)+O(r^{n-3})$, with $\log r$ for $n=3$, and $r^{4-n}u'$ has a limit $b$. The condition of the theorem is $b=0$, and then $u'=O(r^{-3})$ and $u$ is bounded. From \eqref{F}, $F\to b/(2m)$, since $r^{1-n}u\to0$.
+
+\emph{Only if.} In terms of a general gauge, \eqref{gi} gives $f_{ab}=F_{ab}-D_aX_b-D_bX_a$, $f_a=\frac krX_a-\frac rkD_aH_T$ and $H_L=F-\frac{H_T}n-\frac frX_r$. Suppose that all frame components tend to $0$. Then $H_L,H_T\to0$, so $\frac frX_r=F+o(1)$, and $f_t/r\to0$ gives $X_t=o(r^2)$. The $tt$ component is
+\[\frac{h_{tt}}f=\Bigl[-F^t_t-\frac{2\s X_t}f+f'X_r\Bigr]S,\]
+and $rf'/f\to2$, hence $F^t_t-2F\to0$. By \eqref{Ft}, $F^t_t-2F\to-(n-1)b/m$, because the last bracket tends to $2(n-1)$ and the coefficient of $u$ is $O(1/r)$. So $b=0$.
+
+\emph{If.} Let $b=0$. By \eqref{F}--\eqref{Frt} $F$, $rF'$, $F^t_t$, $F^r_r$ and $F_{rt}$ tend to $0$. Take $H_T=0$, $X_t=0$, $X_r=rF/f$. Then $H_L=0$, $f_t=0$, $h_{tt}/f=(-F^t_t+\frac{rf'}fF)S\to0$, $fh_{rr}=[F^r_r-2fX_r'-f'X_r]S\to0$, $h_{rt}=(F_{rt}-\s X_r)S\to0$, and the $ri$ component is $kf^{-1/2}F\,S_i\to0$.
+
+\emph{Extensions.} Near infinity $V_S\approx(\nu^2-\frac14)/\rho^2$ with $\nu=\frac{|n-3|}2$, where $\rho\sim1/r$ is the distance in $\rs$ from the end point. For $b=0$, $\Ph=u/h\sim r^{1-n/2}$; any other solution behaves like $r^{n/2-2}$, for $n=3$ like $r^{-1/2}\log r$. For $n\ge5$ the latter is not square integrable and $A$ is essentially self-adjoint at infinity. For $n=3,4$ the solution with $b=0$ is the smaller one at the end point, which defines the Friedrichs extension. For $n=2$, $\Ph=u/H$ and $r^2u'\to0$ give $\Ph_*=fu'/H-fuH'/H^2\to(6M/m)\Ph$.\hfill$\square$
+
+\begin{remark} A check of the condition: for $M=0$, $K=1$, $\la=-1$ the potential is $\frac{l(l+n-1)+n(n-2)/4}{\sin^2}+\frac{(n-2)(n-4)/4}{\cos^2}$ in $\rs$, and the frequencies with $b=0$ are $l+n-1+2j$, $j=0,1,\dots$. The lowest one for $l=2$ is $n+1=D-1$, the dimension of the stress tensor of a conformal theory in $D-1$ dimensions, as it should be for a fixed boundary metric. For $n=2$ and $4$ the opposite condition would give $l+2+2j$.\end{remark}
+
+\section{Proof of Theorem \ref{A}}\label{sA}
+\emph{Behaviour at the ends.} Let a mode as in (a) be given. By Lemma~\ref{all} it is described by $u$. At the future event horizon $F$ and $F_{ab}$ are smooth, so by Lemma~\ref{inv} $u\,e^{\s t}=e^{\s(t+\rs)}U(r)$ with $U$ smooth at $r_h$. Hence $u=e^{\s\rs}U$ and $fu'=du/d\rs$ tend to $0$ exponentially in $\rs$. For $\la>0$ the same holds at $r_c$ with $e^{-\s\rs}$. For $\la=0$ the potential is $O(r^{-2})$ and $\Ph$ is a combination of solutions $e^{\pm\s\rs}(1+o(1))$. If the growing one occurred, $F$ would grow exponentially by \eqref{F}, against (I$_0$). So $u$ and $fu'$ decay exponentially. For $\la<0$ Theorem~\ref{B} gives $pu'\to0$ with $u$ bounded and $u'=O(r^{-3}).$
+
+\emph{(a)} Multiply \eqref{ueq} by $\bar u$ and integrate. The boundary term $pu'\bar u$ vanishes at both ends, and so does $W|u|^2$ in \eqref{en}: $W=0$ at the horizons, and $W=O(r^{1-n})$ at infinity for $\la<0$. With $\al$ from Proposition~\ref{P},
+\begin{equation}\label{final}-\s^2\int\frac{|u|^2}{fh^2}\,dr=\int\Bigl(p\,\Bigl|u'+\frac{\al u}r\Bigr|^2+\frac{C|u|^2}{r^2h^2}\Bigr)dr>0 .\end{equation}
+All integrals converge ($C$ is bounded, and for $\la<0$ the integrands are $O(r^{-n})$). So $\s^2$ is real and negative, which contradicts $\re\s>0$.
+
+\emph{(b)} For $\s=0$ Lemma~\ref{inv} says that $u$ is smooth at the horizons, so $pu'\bar u$ and $W|u|^2$ vanish there. For $\la<0$ infinity is as before. For $\la=0$ the solutions at infinity behave like $r^{-l}$ and $r^{l+n-1}$. The latter gives $F\sim r^l$, so it is excluded, and for $r^{-l}$ the boundary terms vanish. Now \eqref{final} with $\s=0$ gives $u=0$, and $F=F_{ab}=0$ by \eqref{cov}.
+
+\emph{(c)} For $\la\ge0$, and for $\la<0$, $n\ge3$, $A$ is the Friedrichs extension of its restriction to smooth functions of compact support (Theorem~\ref{B}; for $\la\ge0$ the range of $\rs$ is complete and $V_S$ is bounded). For such functions Lemma~\ref{L1} gives
+\begin{equation}\label{form}(\Ph,A\Ph)=\int\Bigl(|\Ph_*+S\Ph|^2+\frac{fC}{r^2}|\Ph|^2\Bigr)d\rs .\end{equation}
+If $\Ph\ne0$ is in the domain of the extension, take $\Ph_j\to\Ph$ in the form norm; by Fatou's lemma $(\Ph,A\Ph)\ge\int\frac{fC}{r^2}|\Ph|^2d\rs>0$. For $\la<0$, $n=2$ the operator is \emph{not} the Friedrichs extension. Here $V_S$ is bounded, $\rs$ ends at a finite point, and the domain consists of functions $\Ph$ with $\Ph,\Ph_*\to0$ at the horizon and $pu'\to0$ at infinity. Integration by parts gives
+\[(\Ph,A\Ph)=\int(p|u'|^2+q|u|^2)\,dr-\bigl[pu'\bar u\bigr],\]
+since the boundary term of $\Ph$ is cancelled by that of $h'/h$. The bracket vanishes at both ends, and $W|u|^2\to0$ as well, so \eqref{en} gives \eqref{form}.\hfill$\square$
+
+\begin{remark}[energy] For a solution $\Ph(t,\rs)$ of the wave equation $\partial_t^2\Ph+A\Ph=0$ the energy $\int|\partial_t\Ph|^2+|\Ph_*+S\Ph|^2+\frac{fC}{r^2}|\Ph|^2$ is conserved. All terms are positive, so it bounds $\Ph$ on every compact set of the open region for all times. The bound depends on $k^2$.\end{remark}
+
+\begin{remark}[Newton's equation] For $\s=0$ the function $\mathcal Y=r^{n-2}(F^r_r-2F)$ satisfies
+\[(P\mathcal Y')'=R\,\mathcal Y,\qquad P=\frac{f^2}{r^{n-2}f'^2},\qquad R=\frac{f\,[k^2-2(n-1)K+(n-2)f]}{r^nf'^2}.\]
+This is due to Newton \cite{Ne} for spherical horizons and $\la<0$; program 7 confirms it at random exact data also for the other values of $K$ and $\la$. For $\la<0$ and $k^2\ge2(n-1)K$ both coefficients are positive, and multiplication by $\mathcal Y$ and integration give $\mathcal Y=0$. Then the $ri$ equation gives $F^t_t=F^r_r=2F$, the trace gives $nF=0$, and this is another proof of (b). For $\la>0$ $f'$ has a zero and this argument fails.\end{remark}
+
+\section{Growing modes: proof of Theorem \ref{C}}\label{sC}
+Both ends of $\rs$ are complete and $V_S\to0$ exponentially there. Take $u=\chi_L(\rs)$, equal to $1$ on $[-L,L]$ and falling linearly to $0$ on a further length $L$ on each side. As $h$ is bounded below, $\int p|u'|^2dr=O(1/L)$, and for $L\to\infty$ the form tends to
+\begin{equation}\label{J}J=\int_{r_h}^{r_c}\frac{k^2\,[2m-(n+1)(n-2)x]}{2\,r^nH^3}\,dr .\end{equation}
+Let $m\to0^+$ with the hole fixed. On $[r_h,r_c]$ $x$ is bounded below by a positive number, so $H\to\frac{n(n+1)}2x$ uniformly and $J$ tends to a negative number if $n\ge3$. So $J<0$ for $0<m<m_0$. Then $A$ has a negative eigenvalue $-\s^2$, $\s>0$. Its eigenfunction decays like $e^{\s\rs}$ and $e^{-\s\rs}$ at the two ends. By the theory of regular singular points $e^{-\s\rs}\Ph$ is smooth at $r_h$ and $e^{\s\rs}\Ph$ at $r_c$, so $u\,e^{\s t}$ is smooth at both future horizons. By \eqref{cov} the metric perturbation is smooth there in the gauge $X_a=0$, $H_T=0$, and it grows like $e^{\s t}$. \hfill$\square$
+
+\emph{Examples.} $J<0$ is a sufficient test for a given horizon and hole. Let the horizon space be $S^p\times S^q$ with $p\ge3$, $q\ge2$, $n=p+q$ and Ricci tensor $(n-1)\gamma$. The smallest positive eigenvalue on $S^p$ is $p(n-1)/(p-1)$, so $m=q/(p-1)<n-2$. In the Nariai limit $x\to2/(n+1)$ on the whole interval and the bracket in \eqref{J} tends to $2(m-n+2)<0$. For $S^3\times S^2$, $m=1$ and the bracket is negative where $x>\frac19$. The hole with $r_h=1$, $r_c=\frac32$ has $\la=\frac{52}{133}$, $2M=\frac{81}{133}$ and $x\ge x(r_c)=\frac{16}{133}>\frac19$. So it has a growing scalar-type mode. An interpretation, not used in the proof: on the round sphere $m=0$ belongs to a hole displaced from the centre of the static region, which the expansion carries away; for small $m$ something of this remains.
+
+\section{Charge without cosmological constant: proof of Theorem \ref{Dt}}\label{sD}
+Let $N=n-1$, $\delta\ge0$ with $Q^2=(n+1)^2M^2\delta(1+m\delta)$, $a=(1+m\delta)x$, and from now on $H=m+\frac{n(n+1)}2a$, $h=r^{n/2-1}H$. By \cite[(8.21), (8.22)]{IK11} the deformation $S_1=fh'/h$ gives
+\[V_{S-}+fS_1'-S_1^2=\frac{k^2f}{2r^2H}[2m-(n+1)(n-2)a].\]
+With $\omega=\frac{n(n+1)}2\frac aH$ and $rh'/h=\frac n2-1-N\omega$ one finds for $S=S_1+P/r$, for any function $P(r)$, that $V_{S-}+fS'-S^2=fC/r^2$ with
+\begin{equation}\label{star}C=k^2\Bigl(1-\frac{2N\omega}n\Bigr)+rP'-NP+2N\omega P-\frac{P^2}f .\end{equation}
+For $Q=0$ and $P=f\al$ this is \eqref{Cdef}. Choose units with $r_h=1$ and put $s=r^{-N}$. Then $f=(1-s)(1-\kappa s)$, $\kappa=Q^2\in[0,1]$, $2M=1+\kappa$, and $\kappa=1$ is the extremal case. Choose
+\[P=l(1-s).\]
+Then $rP'=lNs$, $P^2/f=l^2(1-s)/(1-\kappa s)$ and, with $k^2=l(l+N)$,
+\[\frac Cl=\frac{l\,s(1-\kappa)}{1-\kappa s}+2Ns-2N\omega\Bigl[\frac{l-1}n+s\Bigr].\]
+Write $a=a_1s$ and multiply by $H/s$. The terms with $a_1s$ cancel, and with $m=(l-1)(l+n)$
+\begin{equation}\label{chain}\frac{HC}{ls}=\frac{l(1-\kappa)H}{1-\kappa s}+2Nm-N(n+1)(l-1)a_1\ \ge\ (l-1)N(n+1)\,(R-a_1),\end{equation}
+where $R=L\,[2+l(1-\kappa)/N]$ and $L=(l+n)/(n+1)>1$; we used $H/(1-\kappa s)\ge m$. Here $a_1=(1+\kappa)(1+m\delta)$ is the larger root of $a^2-(1+\kappa)a=4m\kappa/(n+1)^2$. Since $R\ge2L$ and $R-1-\kappa\ge2L-2$,
+\[R^2-(1+\kappa)R\ \ge\ 4L(L-1)=\frac{4m}{(n+1)^2}\ \ge\ \frac{4m\kappa}{(n+1)^2},\]
+so $R\ge a_1$ and $C\ge0$. For $\kappa<1$ the inequality in \eqref{chain} is strict and $C>0$. For $\kappa=1$, $R=2L=a_1$ and \eqref{chain} is an equality: $C=0$ identically. As in Section~\ref{sA}, a solution with $\re\s>0$ that decays at both ends would satisfy
+\[-\s^2\int|\Ph|^2d\rs=\int\Bigl(|\Ph_*+S\Ph|^2+\frac{fC}{r^2}|\Ph|^2\Bigr)d\rs\ge0,\]
+so $\s^2\le0$, a contradiction. The same formula for functions of compact support gives $-d^2/d\rs^2+V_{S-}\ge0$.\hfill$\square$
+
+\begin{remark} For $\kappa=1$ the function $\Ph_0=1/\bigl(h\,(r^N-r_h^N)^{l/N}\bigr)$ satisfies $d\Ph_0/d\rs=-S\Ph_0$. It is a positive solution with zero energy that decays at infinity, and it is the solution found by Vitchev \cite[Theorem~2]{Vi}. Added here is that the same $P=l(1-s)$ also works below extremality.\end{remark}
+
+\begin{remark} The review \cite[Section~8.4]{IK11} says that near an extremal horizon the negative region of $V_{S-}$ cannot be removed if $S$ is regular at the horizon. This is so if $S/f$ stays bounded, since then $fS'-S^2$ is small compared with $f$, while $V_{S-}$ is of order $f$. The function $S$ used here is smooth at the horizon, but for $\kappa=1$ it vanishes there only to first order and $f$ to second order. So $fS'$ and $S^2$ are both of order $f$. For $\kappa<1$ the value of $S/f$ at the horizon contains the factor $1/(1-\kappa)$.\end{remark}
+
+\section*{Programs}
+The folder \texttt{programs} of the repository
+\begin{center}\url{https://github.com/arhancanli/quantavane-black-hole-stability}\end{center}
+contains seven programs in exact rational arithmetic. (1)~The fields \eqref{cov} solve the linearised Einstein equations, computed from the full metric for $n=2$ to $10$, also for $\s=0$. (2)~The identities and polynomial inequalities of Sections~\ref{s4} and~\ref{s5}, symbolically in all parameters. (3)~The sign of $V_S+fS'-S^2$ at thousands of points from the printed potential \eqref{VS}, with separate code. (4)~The formulas \eqref{F}--\eqref{Frt} and Lemma~\ref{inv}. (5)~The potential $V_{S-}$ as printed in \cite{KI2,IK11}, \eqref{star} and the sign of $C$ in Section~\ref{sD}. (6)~The examples of Section~\ref{sC}. (7)~The trace and the $ri$ equation used in Lemma~\ref{all}, and Newton's equation. Each program contains controls, changed statements that must be rejected. A test at sample points is not a proof; the proofs are the ones on paper.
+
+\section*{Statement on the use of artificial intelligence, and status}
+AI tools were used for assistance in all parts of this work: finding and writing the proofs, the programs, the literature search, the internal checks and the text. The author takes responsibility for the content. This is a preprint. It has not been peer reviewed, and nobody outside the project has checked it. The proofs have not been formalized in a proof assistant.
+
+\begin{thebibliography}{99}\small\setlength{\itemsep}{1pt}
+\bibitem{AD} B.~Araneda, G.~Dotti, Instability of asymptotically anti-de~Sitter black holes under Robin conditions at the timelike boundary, Phys.\ Rev.\ D 96 (2017) 104020, arXiv:1611.03534.
+\bibitem{BM} D.~Birmingham, S.~Mokhtari, Stability of topological black holes, Phys.\ Rev.\ D 76 (2007) 124039, arXiv:0709.2388.
+\bibitem{EST} R.~Emparan, R.~Suzuki, K.~Tanabe, Quasinormal modes of (Anti-)de~Sitter black holes in the $1/D$ expansion, JHEP 04 (2015) 085, arXiv:1502.02820.
+\bibitem{GiHa} G.~W.~Gibbons, S.~A.~Hartnoll, A gravitational instability in higher dimensions, Phys.\ Rev.\ D 66 (2002) 064024, arXiv:hep-th/0206202.
+\bibitem{GHP} G.~W.~Gibbons, S.~A.~Hartnoll, C.~N.~Pope, Bohm and Einstein--Sasaki metrics, black holes and cosmological event horizons, Phys.\ Rev.\ D 67 (2003) 084024, arXiv:hep-th/0208031.
+\bibitem{GH1} O.~Graf, G.~Holzegel, Mode stability results for the Teukolsky equations on Kerr--anti-de~Sitter spacetimes, Class.\ Quant.\ Grav.\ 40 (2023) 045003, arXiv:2205.02801.
+\bibitem{GH2} O.~Graf, G.~Holzegel, Linear stability of Schwarzschild--anti-de~Sitter spacetimes I: The system of gravitational perturbations, arXiv:2408.02251.
+\bibitem{HKW} P.-K.~Hung, J.~Keller, M.-T.~Wang, Linear stability of higher dimensional Schwarzschild spacetimes: decay of master quantities, Ann.\ PDE 6 (2020) 7, doi:10.1007/s40818-020-00083-x, arXiv:1809.05144.
+\bibitem{IK} A.~Ishibashi, H.~Kodama, Stability of higher-dimensional Schwarzschild black holes, Prog.\ Theor.\ Phys.\ 110 (2003) 901, arXiv:hep-th/0305185.
+\bibitem{IK11} A.~Ishibashi, H.~Kodama, Perturbations and stability of static black holes in higher dimensions, Prog.\ Theor.\ Phys.\ Suppl.\ 189 (2011) 165, arXiv:1103.6148.
+\bibitem{IW} A.~Ishibashi, R.~M.~Wald, Dynamics in non-globally-hyperbolic static spacetimes III: anti-de~Sitter spacetime, Class.\ Quant.\ Grav.\ 21 (2004) 2981, arXiv:hep-th/0402184.
+\bibitem{Ki} M.~Kimura, A simple test for stability of black hole by $S$-deformation, Class.\ Quant.\ Grav.\ 34 (2017) 235007, arXiv:1706.01447.
+\bibitem{KT} M.~Kimura, T.~Tanaka, Robustness of the $S$-deformation method for black hole stability analysis, Class.\ Quant.\ Grav.\ 35 (2018) 195008, arXiv:1805.08625.
+\bibitem{Kod} H.~Kodama, Perturbations and stability of higher-dimensional black holes, Lect.\ Notes Phys.\ 769 (2009) 427, arXiv:0712.2703.
+\bibitem{KI1} H.~Kodama, A.~Ishibashi, A master equation for gravitational perturbations of maximally symmetric black holes in higher dimensions, Prog.\ Theor.\ Phys.\ 110 (2003) 701, arXiv:hep-th/0305147.
+\bibitem{KI2} H.~Kodama, A.~Ishibashi, Master equations for perturbations of generalized static black holes with charge in higher dimensions, Prog.\ Theor.\ Phys.\ 111 (2004) 29, arXiv:hep-th/0308128.
+\bibitem{KZ1} R.~A.~Konoplya, A.~Zhidenko, Stability of multidimensional black holes: complete numerical analysis, Nucl.\ Phys.\ B 777 (2007) 182, arXiv:hep-th/0703231.
+\bibitem{KZ2} R.~A.~Konoplya, A.~Zhidenko, Stability of higher dimensional Reissner--Nordstr\"om--anti-de~Sitter black holes, Phys.\ Rev.\ D 78 (2008) 104017, arXiv:0809.2048.
+\bibitem{KZ3} R.~A.~Konoplya, A.~Zhidenko, Instability of higher dimensional charged black holes in the de~Sitter world, Phys.\ Rev.\ Lett.\ 103 (2009) 161101, arXiv:0809.2822.
+\bibitem{MP} G.~Michalogiorgakis, S.~S.~Pufu, Low-lying gravitational modes in the scalar sector of the global AdS$_4$ black hole, JHEP 02 (2007) 023, arXiv:hep-th/0612065.
+\bibitem{Mo} J.~Morgan, V.~Cardoso, A.~S.~Miranda, C.~Molina, V.~T.~Zanchin, Gravitational quasinormal modes of AdS black branes in $d$ spacetime dimensions, JHEP 09 (2009) 117, arXiv:0907.5011.
+\bibitem{Ne} T.~Newton, Sector-complete gauge-invariant Hawking--Page response tomography in Schwarzschild--AdS$_{d+1}$, preprint, 12 September 2026, doi:10.5281/zenodo.22726915.
+\bibitem{Vi} E.~Vitchev, Mode stability of Reissner--Nordstr\"om--Tangherlini black holes in the scalar gravitational sector, for $D=6$--$11$ and every charge up to extremality, preprint, 23 November 2026, doi:10.5281/zenodo.24478146.
+\end{thebibliography}
+\end{document}
