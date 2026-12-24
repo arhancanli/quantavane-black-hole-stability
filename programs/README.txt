@@ -1,5 +1,5 @@
 Programs for "Scalar-type mode stability of static vacuum black holes with a cosmological constant in every dimension"
-(Arhan Canli, Quantavane), version 1.1; the programs are those of version 1.0
+(Arhan Canli, Quantavane), version 1.2; the programs are those of version 1.0
 
 Python 3.9 or newer, no other packages. All tests use exact rational numbers. Run everything inside this folder.
 Each program needs a few seconds or less on one core of a laptop. The last line is RESULT ALL CHECKS PASSED; a check that does
@@ -19,7 +19,7 @@ Each program contains controls: changed statements that must be rejected.
 5. check_charged_flat.py  Section 9. The printed potential V_S- of the charged hole, equation (18), the sign of C, and C = 0 at
                           extremality. n = 2 to 13. Optional argument: seed.
 6. check_instability.py   Section 8. Products S^p x S^q with a rational hole for which the integrand of J is negative everywhere.
-7. check_static.py        Lemma 3 (the trace and the r i equation) and Newton's equation in Section 7.
+7. check_static.py        Lemma 3 (the trace and the r i equation) and Kodama's static equation in Section 7.
 
 What a program proves and what it does not: an identity checked at sample points is a test of the proof on paper, not a proof.
 The symbolic identities in program 2 are complete checks of these identities.
