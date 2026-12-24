@@ -1,6 +1,6 @@
 # Scalar-type mode stability of static vacuum black holes with a cosmological constant in every dimension
 
-**Arhan Canli** (Quantavane). Preprint, version 1.2, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
+**Arhan Canli** (Quantavane). Preprint, version 1.3, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
 
 Kodama and Ishibashi reduced the linear perturbations of static black holes in D dimensions to master equations. For perturbations of scalar type with a cosmological constant Λ, Table I of their review ([arXiv:1103.6148](https://arxiv.org/abs/1103.6148)) has question marks for D ≥ 5 (anti-de Sitter) and D ≥ 7 (de Sitter). The paper gives explicit deformations of the potential that are positive for every mass and every D ≥ 4. For Λ < 0 such potentials were known before in D = 4, and in D ≥ 5 for certain ranges of small masses (Chruściel, Delay and Klinger, 2017).
 
@@ -36,6 +36,7 @@ With the older results for tensor and vector modes: a neutral static black hole 
 What we have not found in earlier work: a proof of Theorem 1 for all masses with Λ < 0 and D ≥ 5 (for static modes and horizons of constant curvature it is Kodama's theorem of 2004), a proof of it for Λ > 0 and D ≥ 7, and one of Theorem 5 for D ≥ 12. Section 1.5 of the paper lists where we looked and where we did not.
 
 ## Versions
+- **1.3** (24 December 2026): wording only; no statement, proof, number or program is changed.
 - **1.2** (24 December 2026): Kodama's theorem of 2004 on static modes is credited. Versions 1.0 and 1.1 did not mention it. The theorems, the proofs and the programs are unchanged.
 - **1.1** (24 December 2026): the earlier work in Riemannian geometry (Anderson, Chruściel and Delay; Chruściel, Delay and Klinger; Klinger; Delay) is credited, and the sentences on earlier proofs are corrected. The theorems, the proofs and the programs are unchanged.
 - **1.0** (24 December 2026): first version.
