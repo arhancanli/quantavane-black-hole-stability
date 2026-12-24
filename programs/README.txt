@@ -1,5 +1,5 @@
 Programs for "Scalar-type mode stability of static vacuum black holes with a cosmological constant in every dimension"
-(Arhan Canli, Quantavane), version 1.0
+(Arhan Canli, Quantavane), version 1.1; the programs are those of version 1.0
 
 Python 3.9 or newer, no other packages. All tests use exact rational numbers. Run everything inside this folder.
 Each program needs a few seconds or less on one core of a laptop. The last line is RESULT ALL CHECKS PASSED; a check that does
